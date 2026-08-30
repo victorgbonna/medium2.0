@@ -1,7 +1,9 @@
 module.exports = function routes(app) {
-    app.use("/requests", require("./request.js"));
-    app.use("/admin", require("./admin.js"));
-    app.use("/payments", require("./payment.js"));
+    // app.use("/requests", require("./request.js"));
+    // app.use("/admin", require("./admin.js"));
+    // app.use("/payments", require("./payment.js"));
+    app.use("/api/posts", require("./post.js"));
+    app.use("/api/categories", require("./category.js"));
 
     app.use((req, res, next) => {
         const error = new Error("Not Found");

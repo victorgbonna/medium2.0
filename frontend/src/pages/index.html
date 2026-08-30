@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ink &amp; Echo - Blog Homepage</title>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 bg-surface-bright border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-margin-md max-w-container-max mx-auto h-20">
+<a class="font-display text-headline-lg font-bold text-primary" href="#">
+                Ink &amp; Echo
+            </a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors duration-200" href="#">
+                    Home
+                </a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">
+                    Categories
+                </a>
+</nav>
+<div class="flex items-center gap-4">
+<button aria-label="Search" class="text-on-surface-variant hover:text-primary transition-colors duration-200">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<a class="hidden md:inline-flex items-center justify-center bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-lg hover:bg-surface-tint transition-colors" href="#">
+                    Write a Blog
+                </a>
+<button class="md:hidden text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="w-full max-w-container-max mx-auto px-margin-sm md:px-margin-md py-margin-lg space-y-margin-lg">
+<!-- Hero & Trending Section (Asymmetric Layout) -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Featured Post (Spans 8 cols) -->
+<article class="lg:col-span-8 bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] overflow-hidden flex flex-col group cursor-pointer transition-transform duration-300 hover:-translate-y-1">
+<div class="relative h-64 sm:h-80 md:h-[400px] w-full overflow-hidden">
+<img alt="Featured Article Image" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A minimalist architectural photograph of a modern concrete building with sharp geometric shadows and bright natural lighting, reflecting a clean, intellectual editorial style with deep forest green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsTpWtYWFSotfCUcdGAw0nyc3n1LxYBmo0sCtJBZHHvv_XfQPav5IHp3SJo5YBabuRhfza86c_fwRj9EzqQ4HHOugVG39_GgM6G-_XVn_DjFA2M6fTIaqTNhvbtQ5DMCCNewvYbqS4h8eC0ZapwBCtJ9dHt2Pru66Malaq25hy3v_aXPd9brz8UmSVwOkz4TfPSGyMyR-V_LoT38P3cN_ma_Y_qD1bKKMt2niBvAIeE04jOiTfh_vi"/>
+<div class="absolute top-4 left-4 bg-surface-bright/90 backdrop-blur-sm px-3 py-1.5 rounded-full border border-outline-variant">
+<span class="font-label-md text-caption text-primary">Technology</span>
+</div>
+</div>
+<div class="p-6 md:p-8 flex-1 flex flex-col justify-between">
+<div class="space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-on-background group-hover:text-primary transition-colors">
+                            The Architecture of Tomorrow: Building for Silence
+                        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant text-truncate-3">
+                            In an increasingly noisy world, modern architecture is turning its focus toward acoustic sanctuaries. We explore how minimal design and innovative materials are reshaping our relationship with urban soundscapes.
+                        </p>
+</div>
+<div class="flex items-center justify-between mt-6 pt-6 border-t border-outline-variant/30">
+<div class="flex items-center gap-4 text-on-surface-variant font-caption text-caption">
+<span>Oct 24, 2024</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span>8 min read</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-caption text-caption">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>12.4k</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Trending Sidebar (Spans 4 cols) -->
+<aside class="lg:col-span-4 flex flex-col gap-6">
+<h3 class="font-headline-md text-headline-md text-on-background flex items-center gap-2 border-b border-outline-variant pb-2">
+<span class="material-symbols-outlined text-primary">trending_up</span>
+                    Most Visited
+                </h3>
+<div class="flex flex-col gap-4">
+<!-- Trending Item 1 -->
+<a class="group flex gap-4 p-4 rounded-lg hover:bg-surface-container-low transition-colors" href="#">
+<span class="font-display text-display text-primary-fixed-dim opacity-50 group-hover:opacity-100 transition-opacity font-bold">01</span>
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-caption text-primary">Lifestyle</span>
+<h4 class="font-headline-md text-body-lg font-semibold text-on-background group-hover:text-primary transition-colors">
+                                The Minimalist's Guide to Digital Organization
+                            </h4>
+</div>
+</a>
+<!-- Trending Item 2 -->
+<a class="group flex gap-4 p-4 rounded-lg hover:bg-surface-container-low transition-colors" href="#">
+<span class="font-display text-display text-primary-fixed-dim opacity-50 group-hover:opacity-100 transition-opacity font-bold">02</span>
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-caption text-primary">Business</span>
+<h4 class="font-headline-md text-body-lg font-semibold text-on-background group-hover:text-primary transition-colors">
+                                Why Slow Growth is the New Startup Mantra
+                            </h4>
+</div>
+</a>
+<!-- Trending Item 3 -->
+<a class="group flex gap-4 p-4 rounded-lg hover:bg-surface-container-low transition-colors" href="#">
+<span class="font-display text-display text-primary-fixed-dim opacity-50 group-hover:opacity-100 transition-opacity font-bold">03</span>
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-caption text-primary">Culture</span>
+<h4 class="font-headline-md text-body-lg font-semibold text-on-background group-hover:text-primary transition-colors">
+                                Rediscovering the Lost Art of Letter Writing
+                            </h4>
+</div>
+</a>
+</div>
+</aside>
+</section>
+<!-- Category Grid Section -->
+<section class="space-y-8">
+<div class="flex justify-between items-end border-b border-outline-variant pb-2">
+<h3 class="font-headline-md text-headline-md text-on-background">Latest in Technology</h3>
+<a class="font-label-md text-label-md text-primary hover:underline decoration-primary" href="#">View All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] overflow-hidden flex flex-col group border border-outline-variant/20 hover:border-outline-variant transition-colors">
+<div class="relative h-48 w-full overflow-hidden bg-surface-variant">
+<img alt="Tech Article 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="A macro shot of a sophisticated circuit board with soft glowing warm lights, blending organic shapes with technological components in a clean, modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLe81TEutmazqu1q3bbCmgYy9Tl9cpm4reVSZXj2TWHWFU4p8doDZ3X2Zt7YlaJ8lzBTc-SyrHbYDckgKZTvFegbid8v0Kthsw1Lk-QANb7FPiFqfkv9fqychvmqH46pjn4LxsXKWeGnBWJPVxo5hqHdwb2sCI0BD1NBnLS3a-hmngGEGC9S0X0Ub2-M3tskkDhsS8IsZiINzZW2P5KoB-tX2ZL-kgmyXKegSDa5Rx5q_BzwNwPQK6"/>
+</div>
+<div class="p-6 flex-1 flex flex-col gap-3">
+<span class="font-label-md text-caption text-primary">Technology</span>
+<h4 class="font-headline-md text-[20px] font-semibold text-on-background leading-snug group-hover:text-primary transition-colors">
+                            Quantum Computing: A Primer for the Curious Mind
+                        </h4>
+<p class="font-body-md text-caption text-on-surface-variant text-truncate-3 mt-2">
+                            Demystifying the complex world of quantum bits and what they mean for the future of cryptography and data processing.
+                        </p>
+<div class="flex items-center gap-4 mt-auto pt-4 text-on-surface-variant font-caption text-[11px] uppercase tracking-wider">
+<span>Oct 22, 2024</span>
+<span>•</span>
+<span>5 min read</span>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] overflow-hidden flex flex-col group border border-outline-variant/20 hover:border-outline-variant transition-colors">
+<div class="relative h-48 w-full overflow-hidden bg-surface-variant">
+<img alt="Tech Article 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="A sleek, modern desk setup featuring minimalist tech gadgets, a mechanical keyboard, and a muted, calm color palette evoking focus and productivity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOMtat3hKS2saEGPUqzrR4n-FJKANkB1Xszv9zaxd_xfSY83YTCu1jf00rmijZVOD14ZLdC2gYDoRzpBZAPsElNPmIDmVM6tw8FUiP1DGZFv3wBt7sewBtXpVUV8fHZs4k2rIuAFPXkBX23316j-FtnLvCwUZ1B5rlvxFBkpgCbX7r6RFPPTRtqU7fS-bKgDI1eQgPpA_Idf-23WVmCSGLNonzXbuom4CFtuGI_4Ni1FxrSqU7M43K"/>
+</div>
+<div class="p-6 flex-1 flex flex-col gap-3">
+<span class="font-label-md text-caption text-primary">Technology</span>
+<h4 class="font-headline-md text-[20px] font-semibold text-on-background leading-snug group-hover:text-primary transition-colors">
+                            The Evolution of E-Ink Displays
+                        </h4>
+<p class="font-body-md text-caption text-on-surface-variant text-truncate-3 mt-2">
+                            How electronic paper technology is making a resurgence in the age of screen fatigue, offering a respite for tired eyes.
+                        </p>
+<div class="flex items-center gap-4 mt-auto pt-4 text-on-surface-variant font-caption text-[11px] uppercase tracking-wider">
+<span>Oct 20, 2024</span>
+<span>•</span>
+<span>6 min read</span>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] overflow-hidden flex flex-col group border border-outline-variant/20 hover:border-outline-variant transition-colors">
+<div class="relative h-48 w-full overflow-hidden bg-surface-variant">
+<img alt="Tech Article 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="Abstract visualization of data streams forming elegant, serene wave patterns in a light gray and soft green palette, representing calm digital flow." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9sWYq0gAS8cWq8dYBRBpKHb-9Xi47lDTJhiwAXxAONGA3mRfKMVSLIFnVjDXGzXpxHJw9-b8N-CVXHt18q9sM7DwTb_lmA4MvhTaZtlMqXa0TZD40dlsRWsBKSDYbo6-DS5kJkXtd4I3zvcNlaiCgnbb4d-B36kCGkgOXxW1Vld7bIJPtV7V9OIR5hHw0XGTOJLaxjUsDyl8SJnzn_J_gKxCspcDTZ-veHmV80dPsk61Zb8ZTsrQA"/>
+</div>
+<div class="p-6 flex-1 flex flex-col gap-3">
+<span class="font-label-md text-caption text-primary">Technology</span>
+<h4 class="font-headline-md text-[20px] font-semibold text-on-background leading-snug group-hover:text-primary transition-colors">
+                            Ethical AI in Everyday Applications
+                        </h4>
+<p class="font-body-md text-caption text-on-surface-variant text-truncate-3 mt-2">
+                            Examining the subtle ways artificial intelligence algorithms make moral decisions in our daily digital interactions.
+                        </p>
+<div class="flex items-center gap-4 mt-auto pt-4 text-on-surface-variant font-caption text-[11px] uppercase tracking-wider">
+<span>Oct 18, 2024</span>
+<span>•</span>
+<span>10 min read</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-bright border-t border-outline-variant mt-margin-lg">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center w-full py-margin-lg px-margin-md max-w-container-max mx-auto gap-8">
+<div class="flex flex-col gap-2">
+<span class="font-display text-headline-md font-bold text-primary">
+                    Ink &amp; Echo
+                </span>
+<p class="font-body-md text-caption text-on-surface-variant">
+                    © 2024 Ink &amp; Echo. All rights reserved.
+                </p>
+</div>
+<nav class="flex flex-wrap gap-6">
+<a class="font-label-md text-label-md text-on-surface-variant hover:underline decoration-primary hover:text-primary transition-all" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:underline decoration-primary hover:text-primary transition-all" href="#">Categories</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:underline decoration-primary hover:text-primary transition-all" href="#">About</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:underline decoration-primary hover:text-primary transition-all" href="#">Terms</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:underline decoration-primary hover:text-primary transition-all" href="#">Privacy</a>
+</nav>
+</div>
+</footer>
+</body></html>

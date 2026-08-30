@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Write a Blog - Ink &amp; Echo</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f9f9ff",
+                        "on-secondary-container": "#626361",
+                        "on-primary-container": "#85af9d",
+                        "secondary": "#5e5e5d",
+                        "surface-container-highest": "#dce2f7",
+                        "on-secondary-fixed-variant": "#464746",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#e9edff",
+                        "outline": "#717974",
+                        "on-tertiary-fixed": "#151c27",
+                        "primary": "#002d20",
+                        "secondary-fixed-dim": "#c7c6c5",
+                        "tertiary-fixed": "#dce2f3",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#3e6657",
+                        "on-tertiary-fixed-variant": "#404754",
+                        "surface-container-low": "#f1f3ff",
+                        "surface-container-high": "#e1e8fd",
+                        "on-error-container": "#93000a",
+                        "surface": "#f9f9ff",
+                        "on-background": "#141b2b",
+                        "secondary-fixed": "#e3e2e0",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#002117",
+                        "inverse-on-surface": "#edf0ff",
+                        "primary-container": "#1a4335",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#a5d0bd",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#c0ecd8",
+                        "on-surface": "#141b2b",
+                        "on-primary-fixed-variant": "#264e40",
+                        "tertiary-container": "#353c49",
+                        "tertiary": "#1f2632",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#293040",
+                        "tertiary-fixed-dim": "#c0c7d6",
+                        "outline-variant": "#c1c8c3",
+                        "on-secondary-fixed": "#1a1c1b",
+                        "surface-dim": "#d3daef",
+                        "secondary-container": "#e0dfde",
+                        "inverse-primary": "#a5d0bd",
+                        "background": "#f9f9ff",
+                        "on-tertiary-container": "#9fa6b5",
+                        "surface-variant": "#dce2f7",
+                        "on-surface-variant": "#414844"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-sm": "16px",
+                        "margin-md": "32px",
+                        "gutter": "24px",
+                        "container-max": "1120px",
+                        "article-max": "720px",
+                        "margin-lg": "64px"
+                    },
+                    "fontFamily": {
+                        "display-mobile": ["Playfair Display"],
+                        "caption": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "display": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-mobile": ["36px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "display": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .editor-content:empty:before {
+            content: attr(data-placeholder);
+            color: #717974;
+            pointer-events: none;
+            display: block; /* For Firefox */
+        }
+        
+        .toolbar-btn {
+            @apply p-2 rounded hover:bg-surface-container-high transition-colors text-on-surface-variant cursor-pointer;
+        }
+        
+        .toolbar-divider {
+            @apply w-[1px] h-6 bg-outline-variant mx-2;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-surface-bright dark:bg-surface w-full z-50 sticky top-0 border-b border-outline-variant dark:border-outline">
+<div class="flex justify-between items-center w-full px-margin-md max-w-container-max mx-auto h-20">
+<!-- Brand -->
+<a class="font-display text-headline-lg font-bold text-primary dark:text-primary-fixed" href="#">
+                Ink &amp; Echo
+            </a>
+<!-- Desktop Navigation -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-container hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+                    Home
+                </a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-container hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+                    Categories
+                </a>
+</div>
+<!-- Actions -->
+<div class="flex items-center space-x-4">
+<button class="p-2 text-primary dark:text-primary-fixed hover:bg-surface-container-low rounded-full transition-colors hidden md:block">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-lg hover:bg-primary-container transition-colors shadow-sm">
+                    Write a Blog
+                </button>
+<button class="md:hidden p-2 text-on-surface-variant">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-article-max mx-auto px-margin-sm md:px-0 py-margin-lg">
+<!-- Editor Header -->
+<header class="mb-margin-md flex justify-between items-center">
+<div class="flex items-center space-x-2 text-on-surface-variant">
+<span class="font-caption text-caption uppercase tracking-wider">Draft</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-caption text-caption">Saved a few seconds ago</span>
+</div>
+<div class="flex space-x-3">
+<button class="px-4 py-2 border border-outline-variant rounded-lg font-label-md text-label-md text-primary hover:bg-surface-container-lowest transition-colors flex items-center space-x-2">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+<span>Preview</span>
+</button>
+<button class="px-6 py-2 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container transition-colors shadow-sm">
+                     Publish Post
+                 </button>
+</div>
+</header>
+<article class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] p-margin-md md:p-margin-lg">
+<!-- Metadata Area -->
+<div class="mb-margin-md space-y-6">
+<!-- Cover Image Upload Placeholder -->
+<div class="w-full h-48 border-2 border-dashed border-outline-variant rounded-lg bg-surface flex flex-col items-center justify-center cursor-pointer hover:border-primary transition-colors hover:bg-surface-container-lowest group relative overflow-hidden" id="cover-upload-area">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary mb-2 transition-colors">image</span>
+<span class="font-label-md text-label-md text-on-surface-variant group-hover:text-primary transition-colors">Add Cover Image</span>
+<p class="font-caption text-caption text-secondary mt-1">Optimal size: 1200 x 630px</p>
+<input accept="image/*" class="absolute inset-0 opacity-0 cursor-pointer" type="file"/>
+</div>
+<!-- Title Input -->
+<textarea class="w-full bg-transparent font-display text-display font-bold text-on-background placeholder:text-outline-variant border-none outline-none resize-none overflow-hidden focus:ring-0 p-0 m-0" oninput="this.style.height = ''; this.style.height = this.scrollHeight + 'px'" placeholder="Article Title..." rows="1"></textarea>
+<div class="flex flex-col md:flex-row gap-4">
+<!-- Category Selection -->
+<div class="relative flex-1 group">
+<select class="w-full appearance-none bg-transparent border-b border-outline-variant focus:border-primary py-2 px-0 font-body-md text-body-md text-on-background outline-none ring-0 focus:ring-0 cursor-pointer">
+<option disabled="" selected="" value="">Select Category</option>
+<option value="design">Design</option>
+<option value="technology">Technology</option>
+<option value="culture">Culture</option>
+<option value="life">Life</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant group-hover:text-primary">expand_more</span>
+</div>
+<!-- Excerpt Input -->
+<input class="w-full flex-2 bg-transparent border-b border-outline-variant focus:border-primary py-2 px-0 font-body-md text-body-md text-on-background placeholder:text-outline-variant outline-none ring-0 focus:ring-0" placeholder="Write a brief excerpt (optional)..." type="text"/>
+</div>
+</div>
+<!-- Sticky Toolbar (Simulated) -->
+<div class="sticky top-24 z-40 bg-surface-container-lowest border border-outline-variant rounded-lg shadow-sm p-1 flex flex-wrap items-center gap-1 mb-margin-sm mx-auto w-fit">
+<button class="toolbar-btn" title="Bold">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">format_bold</span>
+</button>
+<button class="toolbar-btn" title="Italic">
+<span class="material-symbols-outlined">format_italic</span>
+</button>
+<button class="toolbar-btn" title="Underline">
+<span class="material-symbols-outlined">format_underlined</span>
+</button>
+<div class="toolbar-divider"></div>
+<div class="relative group">
+<button class="toolbar-btn flex items-center space-x-1" title="Headings">
+<span class="material-symbols-outlined">title</span>
+<span class="material-symbols-outlined text-[16px]">arrow_drop_down</span>
+</button>
+<!-- Simple dropdown simulated with hover for layout purposes -->
+<div class="absolute left-0 mt-1 hidden group-hover:block bg-surface-container-lowest border border-outline-variant rounded shadow-lg py-1 w-32 z-50">
+<div class="px-3 py-2 hover:bg-surface-container-low cursor-pointer font-headline-md text-headline-md">H1</div>
+<div class="px-3 py-2 hover:bg-surface-container-low cursor-pointer font-headline-md text-[20px] font-semibold">H2</div>
+<div class="px-3 py-2 hover:bg-surface-container-low cursor-pointer font-body-lg text-body-lg font-semibold">H3</div>
+</div>
+</div>
+<div class="toolbar-divider"></div>
+<button class="toolbar-btn" title="Bulleted List">
+<span class="material-symbols-outlined">format_list_bulleted</span>
+</button>
+<button class="toolbar-btn" title="Numbered List">
+<span class="material-symbols-outlined">format_list_numbered</span>
+</button>
+<button class="toolbar-btn" title="Quote">
+<span class="material-symbols-outlined">format_quote</span>
+</button>
+<div class="toolbar-divider"></div>
+<button class="toolbar-btn" title="Insert Image">
+<span class="material-symbols-outlined">image</span>
+</button>
+<button class="toolbar-btn" title="Insert Code">
+<span class="material-symbols-outlined">code</span>
+</button>
+<button class="toolbar-btn" title="Insert Link">
+<span class="material-symbols-outlined">link</span>
+</button>
+</div>
+<!-- Content Area (ContentEditable) -->
+<div class="editor-content w-full min-h-[500px] outline-none font-body-lg text-body-lg text-on-background leading-relaxed prose prose-lg max-w-none" contenteditable="true" data-placeholder="Start writing your story..." style="caret-color: #002d20;">
+<!-- Initial content is empty to show placeholder via CSS -->
+</div>
+</article>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-bright dark:bg-surface border-t border-outline-variant dark:border-outline mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-start w-full py-margin-lg px-margin-md max-w-container-max mx-auto space-y-8 md:space-y-0">
+<!-- Brand -->
+<div>
+<span class="font-display text-headline-md font-bold text-primary dark:text-primary-fixed block mb-4">
+                    Ink &amp; Echo
+                </span>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-container max-w-xs">
+                    Where thoughts find their voice. A minimalist space for clear thinking and focused writing.
+                </p>
+</div>
+<!-- Links -->
+<div class="flex flex-col space-y-4">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-container hover:underline decoration-primary dark:decoration-primary-fixed transition-all" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-container hover:underline decoration-primary dark:decoration-primary-fixed transition-all" href="#">Categories</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-container hover:underline decoration-primary dark:decoration-primary-fixed transition-all" href="#">About</a>
+</div>
+<div class="flex flex-col space-y-4">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-container hover:underline decoration-primary dark:decoration-primary-fixed transition-all" href="#">Terms</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-container hover:underline decoration-primary dark:decoration-primary-fixed transition-all" href="#">Privacy</a>
+</div>
+<!-- Copyright -->
+<div class="md:self-end">
+<span class="font-caption text-caption text-secondary">
+                    © 2024 Ink &amp; Echo. All rights reserved.
+                </span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple script to auto-resize the title textarea
+        const titleTextarea = document.querySelector('textarea');
+        if(titleTextarea) {
+             titleTextarea.addEventListener('input', function() {
+                this.style.height = 'auto';
+                this.style.height = (this.scrollHeight) + 'px';
+            });
+        }
+
+        // Basic image upload area feedback
+        const coverUploadArea = document.getElementById('cover-upload-area');
+        const fileInput = coverUploadArea.querySelector('input[type="file"]');
+
+        fileInput.addEventListener('change', function(e) {
+            if(this.files && this.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    coverUploadArea.style.backgroundImage = `url(${e.target.result})`;
+                    coverUploadArea.style.backgroundSize = 'cover';
+                    coverUploadArea.style.backgroundPosition = 'center';
+                    // Hide the icon and text once image is selected
+                    coverUploadArea.querySelectorAll('span, p').forEach(el => el.style.display = 'none');
+                }
+                reader.readAsDataURL(this.files[0]);
+            }
+        });
+    </script>
+</body></html>

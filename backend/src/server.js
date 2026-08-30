@@ -14,12 +14,12 @@ app.use(express.urlencoded({ limit: "1000000mb", extended: true }));
 app.use(express.json({ limit: "1000000mb", extended: true }));
 
 const db = require("./configs/constants").mongoURI;
-
+// console.log({db})
 
 mongoose
   .connect(db, {
-    useNewUrlParser: true,
-    useUnifiedTopology: true
+    // useNewUrlParser: true,
+    // useUnifiedTopology: true
   })
   .then(() => {
     console.log("MongoDB Connected")

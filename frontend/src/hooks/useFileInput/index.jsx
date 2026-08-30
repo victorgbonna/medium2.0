@@ -3,8 +3,10 @@ import { useHttpServices } from "..";
 import { consolelog } from "@/configs";
 
 const useFileInput = () => {
-  const CLOUD_NAME = "greyhairedgallery";
-  const CLOUD_PRESETS = "vaisualize_doc_urls_364637732837";
+  // const CLOUD_NAME = "greyhairedgallery";
+  // const CLOUD_PRESETS = "vaisualize_doc_urls_364637732837";
+  const CLOUD_NAME = "greyhairedgallery"
+  const CLOUD_PRESETS = 'voql-test-8b2d-5bfff0e05162'
 
   const [fileData, setFileData] = useState({});
 
@@ -36,8 +38,8 @@ const useFileInput = () => {
   };
 
 
-  const uploadFile = async () => {
-    const { file } = fileData;
+  const uploadFile = async (selectedFile = fileData.file) => {
+    const file = selectedFile;
     if (!file) return { error: "No file selected" };
 
     try {
